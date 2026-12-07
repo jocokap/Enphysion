@@ -573,3 +573,28 @@ footer .inner-footer .footer-socials img {
    opacity: 1;
    transform: scaleY(1);
 }
+/* Homepage "Start my movement journey" call to action */
+.journey-hero-cta {
+   justify-items: start;
+}
+
+.journey-hero-btn.btn-m {
+   background: #4154ff;
+   color: #fff;
+   padding: 0.75rem 2rem;
+   width: fit-content;
+}
+
+.journey-hero-btn.btn-m:hover {
+   background: #0016d2;
+   border-color: #0016d2;
+}
+
+.journey-hero-time {
+   font-size: 14px;
+}
+
+.journey-hero-trust {
+   font-size: 13px;
+   color: #0016d2;
+}

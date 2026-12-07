@@ -637,3 +637,49 @@ footer .inner-footer .footer-socials img {
    }
 }
 
+
+/* Nav "Start my movement journey" button (every page) */
+a.nav-journey {
+   background: #4154ff;
+   color: #fff;
+   border: 1px solid #4154ff;
+   border-radius: 45px;
+   padding: 0.5rem 1.25rem;
+   white-space: nowrap;
+   transition: background-color 0.2s ease;
+}
+
+a.nav-journey:hover {
+   background: #0016d2;
+   border-color: #0016d2;
+   color: #fff;
+}
+
+/* Keep menu items on one line now that the menu has one more item */
+nav .links a {
+   white-space: nowrap;
+}
+
+nav .links {
+   gap: 2rem;
+}
+
+@media only screen and (max-width: 1300px) {
+   nav .links {
+      gap: 1.5rem;
+   }
+}
+
+@media only screen and (max-width: 1150px) {
+   nav .links {
+      gap: 1rem;
+   }
+
+   nav .links a {
+      font-size: 15px;
+   }
+
+   nav .links a.nav-journey {
+      padding: 0.4rem 1rem;
+   }
+}
