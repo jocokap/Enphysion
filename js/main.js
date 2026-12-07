@@ -82,7 +82,7 @@ setTimeout(() => {
 
       // Set the actual src attribute after the page has loaded
       calendlyIframe.src =
-         "https://calendly.com/enphysion?embed_domain=www.enphysion.com&embed_type=Inline";
+         "https://calendly.com/enphysion/15min?embed_domain=www.enphysion.com&embed_type=Inline";
    });
 }, 10);
 
