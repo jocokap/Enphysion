@@ -313,7 +313,7 @@
       return '<div class="journey-price t-c g-10">' +
          '<p class="journey-price-label c-b">Start for</p>' +
          '<p class="glp-price-amount c-b">$149</p>' +
-         '<p class="c-g">Your evaluation, a custom program, and three follow-up sessions in your first month. Then $99/month.</p>' +
+         '<p class="c-g">Your evaluation and one follow-up session in your first week. Then $99/month.</p>' +
          '</div>';
    }
 
