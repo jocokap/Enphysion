@@ -1,0 +1,224 @@
+/* "Start my movement journey" quiz — journey.html */
+
+.journey-section {
+   padding-top: 0;
+}
+
+.journey-card {
+   max-width: 760px;
+   margin: 0 auto;
+   padding: 2.5rem 2.5rem 2rem;
+   background: #fff;
+   box-shadow: 20px 20px 40px rgba(0, 0, 0, 0.2);
+   border-radius: 15px;
+   border-top: 6px solid #0016d2;
+}
+
+.journey-card h2:focus {
+   outline: none;
+}
+
+.journey-small {
+   font-size: 14px;
+}
+
+.journey-start {
+   justify-self: center;
+   padding: 0.7rem 2.5rem;
+}
+
+/* Progress */
+.journey-progress {
+   height: 6px;
+   background: #e6e9ff;
+   border-radius: 6px;
+   overflow: hidden;
+   margin-bottom: 1.25rem;
+}
+
+.journey-progress > div {
+   height: 100%;
+   background: #4154ff;
+   border-radius: 6px;
+   transition: width 0.3s ease;
+}
+
+.journey-count {
+   font-size: 14px;
+   font-weight: 600;
+   letter-spacing: 0.12em;
+   text-transform: uppercase;
+   margin-bottom: 0.5rem;
+}
+
+.journey-card h2 {
+   margin-bottom: 1.5rem;
+}
+
+/* Answer buttons */
+.journey-options {
+   display: grid;
+   grid-gap: 12px;
+}
+
+.journey-options-grid {
+   grid-template-columns: 1fr 1fr;
+}
+
+.journey-option {
+   font-family: "Poppins", sans-serif;
+   font-size: 17px;
+   line-height: 1.4;
+   text-align: left;
+   color: #1c1d21;
+   background: #fff;
+   border: 1px solid #c8cdf5;
+   border-radius: 12px;
+   padding: 1rem 1.25rem;
+   cursor: pointer;
+   transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.journey-option:hover,
+.journey-option:focus-visible {
+   background: #f2f4ff;
+   border-color: #4154ff;
+   outline: none;
+}
+
+.journey-back {
+   font-family: "Poppins", sans-serif;
+   font-size: 15px;
+   color: #444;
+   background: none;
+   border: none;
+   padding: 0.5rem 0;
+   margin-top: 1rem;
+   cursor: pointer;
+}
+
+.journey-back:hover {
+   color: #0016d2;
+}
+
+.journey-foot {
+   display: flex;
+   justify-content: space-between;
+}
+
+/* Result */
+.journey-program {
+   margin-bottom: 0 !important;
+}
+
+.journey-headline {
+   font-size: 22px;
+   font-weight: 500;
+   color: #1c1d21;
+}
+
+.journey-personal {
+   padding: 1rem 1.25rem;
+   background: #f2f4ff;
+   border-left: 4px solid #0016d2;
+   border-radius: 10px;
+   color: #1c1d21;
+}
+
+.journey-focus {
+   list-style: none;
+   display: grid;
+   grid-gap: 8px;
+}
+
+.journey-focus li {
+   position: relative;
+   padding-left: 2rem;
+   color: #444;
+}
+
+.journey-focus li::before {
+   content: "";
+   position: absolute;
+   left: 0;
+   top: 0.25em;
+   width: 1.1rem;
+   height: 1.1rem;
+   background: url("../img/check.png") center / contain no-repeat;
+}
+
+.journey-story {
+   padding: 1.25rem 1.5rem;
+   border-radius: 12px;
+   background: #fafafa;
+   font-style: italic;
+   color: #1c1d21;
+}
+
+.journey-story cite {
+   display: block;
+   margin-top: 0.5rem;
+   font-style: normal;
+   font-weight: 600;
+   font-size: 15px;
+}
+
+.journey-price {
+   padding: 1.5rem;
+   border: 1px solid #c8cdf5;
+   border-radius: 15px;
+}
+
+.journey-price-label {
+   font-size: 14px;
+   font-weight: 600;
+   letter-spacing: 0.15em;
+   text-transform: uppercase;
+}
+
+.journey-cta {
+   padding: 2rem 1.5rem;
+   background: #0016d2;
+   border-radius: 15px;
+}
+
+.journey-book {
+   justify-self: center;
+}
+
+.journey-book .btn-m {
+   padding: 0.7rem 2.5rem;
+}
+
+@media only screen and (max-width: 700px) {
+   .journey-card {
+      padding: 1.75rem 1.25rem 1.5rem;
+      border-radius: 12px;
+   }
+
+   .journey-options-grid {
+      grid-template-columns: 1fr;
+   }
+
+   .journey-option {
+      font-size: 16px;
+   }
+
+   .journey-headline {
+      font-size: 19px;
+   }
+}
+
+.journey-header h1 {
+   font-size: 48px;
+}
+
+.journey-header .mxw-700 {
+   max-width: 860px;
+}
+
+@media only screen and (max-width: 700px) {
+   .journey-header h1 {
+      font-size: 34px;
+   }
+}
