@@ -598,3 +598,84 @@ footer .inner-footer .footer-socials img {
    font-size: 13px;
    color: #0016d2;
 }
+
+/* "See How It Works": steps + anatomy video */
+.how-grid {
+   display: grid;
+   grid-template-columns: 1fr 1fr;
+   grid-gap: 48px;
+   align-items: center;
+}
+
+.how-steps {
+   list-style: none;
+   counter-reset: how;
+   display: grid;
+   grid-gap: 28px;
+}
+
+.how-steps li {
+   counter-increment: how;
+   position: relative;
+   padding-left: 64px;
+}
+
+.how-steps li::before {
+   content: counter(how);
+   position: absolute;
+   left: 0;
+   top: 0;
+   width: 44px;
+   height: 44px;
+   border-radius: 50%;
+   background: #fff;
+   color: #0016d2;
+   font-weight: 700;
+   font-size: 20px;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+}
+
+.how-steps h3 {
+   margin-bottom: 4px;
+}
+
+.how-video-frame {
+   position: relative;
+   aspect-ratio: 16 / 9;
+   border-radius: 12px;
+   overflow: hidden;
+   box-shadow: 20px 20px 40px rgba(0, 0, 0, 0.25);
+   background: #000;
+}
+
+.how-video-frame iframe {
+   position: absolute;
+   inset: 0;
+   width: 100%;
+   height: 100%;
+   border: 0;
+}
+
+.how-video-caption {
+   text-align: center;
+   font-size: 15px;
+   opacity: 0.9;
+}
+
+.how-cta {
+   display: flex;
+   justify-content: center;
+   margin-top: 48px;
+}
+
+.how-cta .btn-m {
+   padding: 0.75rem 2rem;
+}
+
+@media only screen and (max-width: 1000px) {
+   .how-grid {
+      grid-template-columns: 1fr;
+   }
+}
