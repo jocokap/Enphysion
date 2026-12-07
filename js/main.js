@@ -17,18 +17,12 @@ const glide = new Glide(".reviews-glide", {
    },
 });
 
-const logo = document.querySelector(".logo");
-
-window.addEventListener("scroll", function () {
-   0 === window.scrollY
-      ? (nav.classList.add("top"), (logo.src = "img/logo-w.png"))
-      : (nav.classList.remove("top"), (logo.src = "img/logo-blue.png"));
-}),
-   nav.classList.add("top"),
-   window.scrollTo({
-      top: 0,
-      behavior: "smooth",
-   });
+// The menu bar stays solid white with the blue logo at all times, so the logo and
+// links stay readable over the blue wave at the top of the homepage.
+window.scrollTo({
+   top: 0,
+   behavior: "smooth",
+});
 
 glide.on("run", function () {
    // Hide overflow content when glide is active
