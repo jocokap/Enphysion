@@ -575,7 +575,8 @@ footer .inner-footer .footer-socials img {
 }
 /* Homepage "Start my movement journey" call to action */
 .journey-hero-cta {
-   justify-items: start;
+   justify-items: center;
+   text-align: center;
 }
 
 .journey-hero-btn.btn-m {
