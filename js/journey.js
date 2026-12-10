@@ -13,9 +13,13 @@
  *   story: { quote: "I can carry my groceries up the stairs again.", who: "Margaret, 72" }
  * A program with story: null simply shows no testimonial.
  *
- * Calendly: the booking popup pre-fills three custom questions, in this order:
- *   1 Program, 2 Main concern, 3 In-person or virtual eval?
- * Add those three questions to the 15min event in Calendly, in that order.
+ * Calendly: answers pre-fill the 15min event's custom questions BY POSITION (a1 = first question).
+ * Current order on that event (keep in sync if you reorder questions in Calendly):
+ *   a1 "Please share anything that will help prepare..."  <- main concern from the quiz
+ *   a2 Phone number                                        <- left blank for the person
+ *   a3 "How did you hear about us?" (required)             <- "EnPhysion website quiz"
+ *   a4 "Which program or primary goal..."                  <- program name
+ *   a5 "In Person (Boston Area) or Virtual Evaluation"     <- eval answer
  */
 (function () {
    var CALENDLY_URL = 'https://calendly.com/enphysion/15min';
@@ -374,9 +378,10 @@
          .join(' / ');
       if (state.unsure) concern = 'Not sure / something else';
       return {
-         a1: PROGRAMS[state.program].name,
-         a2: concern,
-         a3: a.eval ? a.eval.label : ''
+         a1: concern ? 'From the quiz: ' + concern : '',
+         a3: 'EnPhysion website quiz',
+         a4: PROGRAMS[state.program].name,
+         a5: a.eval ? a.eval.label : ''
       };
    }
 
