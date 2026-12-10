@@ -2,7 +2,7 @@
  * "Start my movement journey" quiz.
  *
  * Flow: intro -> Q1 (picks the program) -> the program's follow-up question(s)
- *       -> Q3 (doctor) -> Q4 (evaluation) -> result page with a Calendly button.
+ *       -> Q4 (evaluation) -> result page with a Calendly button.
  * Life Beyond Pain asks about Medicare first; "Yes" goes to a screen-out page that
  * offers the six training programs instead.
  *
@@ -13,9 +13,9 @@
  *   story: { quote: "I can carry my groceries up the stairs again.", who: "Margaret, 72" }
  * A program with story: null simply shows no testimonial.
  *
- * Calendly: the booking popup pre-fills four custom questions, in this order:
- *   1 Program, 2 Main concern, 3 Working with a doctor?, 4 In-person or virtual eval?
- * Add those four questions to the 15min event in Calendly, in that order.
+ * Calendly: the booking popup pre-fills three custom questions, in this order:
+ *   1 Program, 2 Main concern, 3 In-person or virtual eval?
+ * Add those three questions to the 15min event in Calendly, in that order.
  */
 (function () {
    var CALENDLY_URL = 'https://calendly.com/enphysion/15min';
@@ -187,15 +187,6 @@
       }]
    };
 
-   var Q3 = {
-      id: 'doctor', text: 'Are you working with a doctor on this?',
-      options: [
-         { label: 'Yes, a concierge or primary care doctor' },
-         { label: 'Yes, a specialist' },
-         { label: 'Not right now' }
-      ]
-   };
-
    var Q4 = {
       id: 'eval', text: 'How would you like to start?',
       options: [
@@ -225,7 +216,7 @@
    }
 
    function allQuestions() {
-      var list = [Q1, Q3, Q4];
+      var list = [Q1, Q4];
       Object.keys(FOLLOWUPS).forEach(function (k) { list = list.concat(FOLLOWUPS[k]); });
       return list;
    }
@@ -238,7 +229,7 @@
    function stepsFor(program, includeQ1) {
       var steps = includeQ1 ? [Q1] : [];
       if (program && !state.unsure) steps = steps.concat(FOLLOWUPS[program]);
-      return steps.concat([Q3, Q4]);
+      return steps.concat([Q4]);
    }
 
    /* ---------- Rendering ---------- */
@@ -377,7 +368,7 @@
    function calendlyAnswers() {
       var a = state.answers;
       var concern = state.steps
-         .filter(function (q) { return q !== Q1 && q !== Q3 && q !== Q4 && a[q.id]; })
+         .filter(function (q) { return q !== Q1 && q !== Q4 && a[q.id]; })
          .map(function (q) { var o = a[q.id]; return o.calendly !== undefined ? o.calendly : o.label; })
          .filter(Boolean)
          .join(' / ');
@@ -385,8 +376,7 @@
       return {
          a1: PROGRAMS[state.program].name,
          a2: concern,
-         a3: a.doctor ? a.doctor.label : '',
-         a4: a.eval ? a.eval.label : ''
+         a3: a.eval ? a.eval.label : ''
       };
    }
 
