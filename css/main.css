@@ -680,3 +680,31 @@ footer .inner-footer .footer-socials img {
       grid-template-columns: 1fr;
    }
 }
+
+/* Simplified homepage */
+.home-sub { font-size: 24px; line-height: 1.45; max-width: 26em; }
+.home-diff { padding-top: 80px; padding-bottom: 80px; color: #fff; }
+.home-diff, .home-points, .home-team { padding-left: 24px; padding-right: 24px; }
+.home-diff h2 { max-width: 18em; margin: 12px 0 20px; }
+.home-eyebrow { font-weight: 600; color: #cfd8ff; }
+.home-lead { font-size: 20px; line-height: 1.6; max-width: 40em; }
+.home-points { padding-top: 70px; padding-bottom: 30px; }
+.home-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.home-card { background: #eef1ff; border-radius: 16px; padding: 32px 28px; }
+.home-card h3 { margin-bottom: 10px; }
+.home-team { padding-top: 50px; padding-bottom: 90px; }
+.home-faces { list-style: none; padding: 0; margin: 32px 0; display: grid; grid-template-columns: repeat(5, 1fr); gap: 24px; }
+.home-faces img { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 50%; margin-bottom: 14px; }
+.home-faces p { font-size: 15px; line-height: 1.4; }
+.home-team-btn { display: inline-block; }
+.home-proof { display: flex; align-items: center; gap: 16px; color: #fff; margin-top: 16px; }
+.home-proof img { width: 56px; height: auto; flex: none; }
+.home-more { margin-top: 24px; color: #fff; }
+.home-more summary { cursor: pointer; font-weight: 600; padding: 12px 0; }
+@media (max-width: 800px) {
+   .home-sub { font-size: 19px; }
+   .home-diff { padding-top: 56px; padding-bottom: 56px; }
+   .home-lead { font-size: 17px; }
+   .home-cards { grid-template-columns: 1fr; }
+   .home-faces { grid-template-columns: repeat(2, 1fr); }
+}
