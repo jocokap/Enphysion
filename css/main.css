@@ -689,7 +689,7 @@ footer .inner-footer .footer-socials img {
 .home-eyebrow { font-weight: 600; color: #cfd8ff; }
 .home-lead { font-size: 20px; line-height: 1.6; max-width: 40em; }
 .home-points { padding-top: 70px; padding-bottom: 30px; }
-.home-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.home-cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
 .home-card { background: #eef1ff; border-radius: 16px; padding: 32px 28px; }
 .home-card h3 { margin-bottom: 10px; }
 .home-team { padding-top: 50px; padding-bottom: 90px; }
