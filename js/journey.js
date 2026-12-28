@@ -1,5 +1,5 @@
 /*
- * "Start my movement journey" quiz.
+ * "Start my journey" quiz.
  *
  * Flow: intro -> Q1 (picks the program) -> the program's follow-up question(s)
  *       -> Q4 (evaluation) -> result page with a Calendly button.
